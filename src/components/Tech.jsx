@@ -76,8 +76,11 @@ const Tech = () => {
   return (
     <section>
       <motion.div variants={textVariant()} initial="hidden" whileInView="show">
-        <p className={`${styles.sectionSubText} text-center`}>
+        {/* <p className={`${styles.sectionSubText} text-center`}>
           Here are all the languages, tools and technologies that I work with
+        </p> */}
+        <p className={`${styles.sectionSubText} text-center`}>
+          Here are the tools I work with
         </p>
         <h2 className={`${styles.sectionHeadText} text-center`}>My Stack.</h2>
       </motion.div>

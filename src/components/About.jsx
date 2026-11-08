@@ -16,7 +16,7 @@ const About = () => {
           whileInView="show"
         >
           <p className={styles.sectionSubText}>
-            Meet Samuel Oluwatimilehin Aluko <br /> (THE CRACK DEV.)
+            Meet Samuel
           </p>
           <h2 className={styles.sectionHeadText}>About Me.</h2>
         </motion.div>
@@ -27,15 +27,18 @@ const About = () => {
           className="mt-4 text-foreground-muted text-base md:text-lg max-w-3xl leading-9"
         >
           Most websites don't fail because the business is bad. They fail
-          because of the first impression. <br /> <br /> I'm Samuel, a Frontend
-          Developer who builds websites that make brands look credible and get
-          found. For the past 5 years, I've been turning ideas into fast,
+          because of the first impression. <br /> <br />
+          {/* I build websites that make brands look credible and get
+          found. */}
+          For the past 5 years, I've been turning ideas into fast,
           responsive, easy-to-use web applications that turn visitors into loyal
           customers. <br /> <br /> My approach is simple: understand the goal,
           study the design, then write code that's clean, accessible and easy to
-          maintain. Whether it's a landing page, a Shopify store, a web app or a
+          maintain.
+          {/* Whether it's a landing page, a Shopify store, a web app or a
           full product interface, I build with one question in mind: what will
-          make this work for the people using it? <br /> <br /> If you're a
+          make this work for the people using it? */}
+          <br /> <br /> If you're a
           founder, a growing brand, or a professional who needs a website that
           earns trust and brings in the right people, let's talk.
         </motion.p>

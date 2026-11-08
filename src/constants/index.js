@@ -291,7 +291,7 @@ const projects = [
   {
     name: "TUFFMAN",
     description:
-      "An elegant e-commerce website for TUFFMAN, the premium brand founded by Nigerian music star, ADEKUNLE GOLD. The platform showcases handcrafted collections like WAVE, a premium earring available in Gold and Silver. The platform also delivers a seamless shopping experience, and reflects the brand's bold identity, luxury, and contemporary style.",
+      "An elegant e-commerce website for TUFFMAN, the premium brand founded by Nigerian music star, ADEKUNLE GOLD. The platform showcases handcrafted collections like WAVE, a premium earring available in Gold, Silver and Rose Gold. The platform also delivers a seamless shopping experience, and reflects the brand's bold identity, luxury, and contemporary style.",
     tags: [
       {
         name: "shopify",

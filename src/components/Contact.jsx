@@ -175,8 +175,8 @@ const Contact = () => {
         className="bg-contact-surface p-8 rounded-2xl w-full md:w-[75%]"
       >
         <p className={styles.sectionSubText}>
-          Get in touch, Let's discuss. <br />{" "}
-          <span className="lowercase">(You'll get a prompt reply from me)</span>
+          Get in touch. <br />{" "}
+          {/* <span className="lowercase">(You'll get a prompt reply from me)</span> */}
         </p>
         <h3 className={styles.sectionHeadText}>Contact Me.</h3>
 
