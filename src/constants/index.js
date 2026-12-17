@@ -45,6 +45,7 @@ import {
   vectosenselanding,
   tuffmanlanding,
   diffbydatslanding,
+  healthmathslanding,
 } from "../assets";
 
 export const navLinks = [
@@ -288,6 +289,33 @@ const testimonials = [
 ];
 
 const projects = [
+  {
+    name: "HealthMaths",
+    description:
+      "HealthMaths is a platform I founded and developed to make clinical calculations easier and more accessible. It provides medical students and healthcare professionals with a collection of clinical formulas, calculators, and useful interpretations, all in one place. I built it to solve a real challenge I experienced during medical training, with offline accessibility at its core.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "tailwindcss",
+        color: "green-text-gradient",
+      },
+      {
+        name: "vitest",
+        color: "white-text-gradient",
+      },
+    ],
+    image: healthmathslanding,
+
+    live_site_link: "https://www.healthmaths.com",
+  },
+
   {
     name: "TUFFMAN",
     description:

@@ -48,6 +48,7 @@ import moviesbanklanding from "./landings/moviesbanklanding.png";
 import vectosenselanding from "./landings/vectosenselanding.png";
 import tuffmanlanding from "./landings/tuffmanlanding.png";
 import diffbydatslanding from "./landings/diffbydatslanding.png";
+import healthmathslanding from "./landings/healthmathslanding.png";
 
 export {
   logo,
@@ -98,5 +99,6 @@ export {
   moviesbanklanding,
   vectosenselanding,
   tuffmanlanding,
-  diffbydatslanding
+  diffbydatslanding,
+  healthmathslanding,
 };
